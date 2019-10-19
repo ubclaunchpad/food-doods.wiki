@@ -1,4 +1,4 @@
-# Research on React Native Compatibility with Swift
+## Research on React Native Compatibility with Swift
 
 - Modules can only be imported one-way
 
@@ -6,11 +6,11 @@
 
 - React Native compiles into native Swift, so there is no contract for what the source output code will do, so it is hard to implement with natively written Swift code
 
-## Verdict: 
+### Verdict: 
 - Since we are not planning to make an Android app as well, it seems that React Native + Swift does not suit our needs as well as a pure Swift iOS application.
 
 
-# Document Setup
+## Document Setup
 
 - Currently, we have set up the Swift boilerplate code in an Xcode project
 
