@@ -3,12 +3,11 @@
 
 - Main ViewController is a TabBarViewController with two tab views (more to be added later)
 
-- First tab is a NavigationController with a nested TableView
-* This is currently the PantryView
+- First tab is a NavigationController with a nested TableView (currently the PantryView)
 
--The PantryView Cells segue into the ItemView
+- The PantryView Cells segue into the ItemView
 
--Second tab is a "Hello World" placeholder view 
+- Second tab is a "Hello World" placeholder view 
 
 ### MVC (Model-View-Controller) Structure
 - The Views folder contains all the code for the setup of each of the physical UI views, with constraints and layout.
@@ -26,8 +25,7 @@
 
 2) Once in Xcode, in the top bar, on the left side, there should be a simulation selector next to the run and stop buttons named Food-Doods-Prototype and it is probably set to Generic iOS Device. Change this to iPhone XS or whatever simulation device you want to see the app run on.
 
-3) Once selected you should be able to click the run button, and it should open the iOS simulator, with a fully interactable simulation of the application.
-
+3) Once selected you should be able to click the run button, and it should open the iOS simulator, with a fully interactive simulation of the application.
 
 
 ### Research on React Native Compatibility with Swift
