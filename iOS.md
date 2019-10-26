@@ -1,6 +1,4 @@
 ## Document Setup
-- The main view controller is a Tab Bar View with two tabs
-
 - Main ViewController is a TabBarViewController with two tab views (more to be added later)
 
 - First tab is a NavigationController with a nested TableView (currently the PantryView)
