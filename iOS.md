@@ -26,7 +26,7 @@
 3) Once selected you should be able to click the run button, and it should open the iOS simulator, with a fully interactive simulation of the application.
 
 
-### Research on React Native Compatibility with Swift
+## Research on React Native Compatibility with Swift
 
 - Modules can only be imported one-way
 
