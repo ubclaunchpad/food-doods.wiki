@@ -12,7 +12,7 @@ The ingredient service is responsible for:
 Perform a search on the ingredient database by name.
 
 ### /ingredient
-`GET /ingredient?id=...`
+`GET /ingredient/:id`
 
 Retrieve ingredient data based on an ID
 
@@ -24,7 +24,7 @@ Add an ingredient to the database
 * name
 * unitCategory (1 - volume [mL, L,], 2 - weight [g, kg], 3 - units)
 
-`PATCH /ingredient`
+`PATCH /ingredient/:id`
 
 Modify an ingredient within the database
 
@@ -32,7 +32,7 @@ Modify an ingredient within the database
 * name
 * unitCategory
 
-`DELETE /ingredient`
+`DELETE /ingredient/:id`
 
 Delete an ingredient from the database
 
@@ -44,16 +44,16 @@ Add a user to the database
 **Body**
 * externalId (corresponding user service ID)
 
-`DELETE /user`
+`DELETE /user/:id`
 
 Remove a user from the database
 
 ### /user/ingredient
-`GET /user/ingredient`
+`GET /user/ingredient/:id`
 
-Retrieve a user's ingredient list
+Retrieve a user's ingredient list (by user ID)
 
-`POST /user/ingredient`
+`POST /user/ingredient/:id`
 
 Add a new ingredient to a user's ingredient list
 
@@ -61,13 +61,13 @@ Add a new ingredient to a user's ingredient list
 * ingredientId
 * quantity
 
-`PATCH /user/ingredient`
+`PATCH /user/ingredient/:id`
 
-Update the quantity of an ingredient to a user's ingredient list
+Update the quantity of an ingredient to a user's ingredient list (by user ID)
 
 **Allowed Updates**
 * quantity
 
-`DELETE /user/ingredient`
+`DELETE /user/ingredient/:id`
 
-Remove an ingredient from a user's ingredient list
+Remove an ingredient from a user's ingredient list (by user ID)
