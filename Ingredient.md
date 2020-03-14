@@ -6,6 +6,17 @@ The ingredient service is responsible for:
 2. storing user _inventories_ containing owned-ingredients and their quantities
 
 ## API
+### /parse
+`POST /parse`
+
+Parses a recipe object
+
+**Body**
+* recipe - `{ ingredients: string[] }`
+
+**Response**
+* ingredients - array of ingredient objects, where each ingredient is `{ id: number, quantity: number, name: string }`
+
 ### /search
 `GET /search?query=...`
 
