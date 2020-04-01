@@ -1,4 +1,10 @@
 # Ingredient Service
+
+## Running
+
+1. Make sure to download the latest [dev.env](https://drive.google.com/drive/folders/1uUzwbb_W4nKSZF4VsxElfWTKqiZLCIhH) file and place it in `/config/`.
+2. Go to `/ingredient`, then run `npm i && npm start`.
+
 ## Purpose
 
 The ingredient service is responsible for:
